@@ -14,7 +14,7 @@ Use the `outstanding-items` skill in any task where I make more than one request
 - The outstanding items are mine. Being on the list, being suggested, being
   ranked first, being old, being urgent, or being labelled `in-progress` is
   never permission to work on something. Only my current message naming the
-  item is — it covers that item only and ends with the response turn.
+  item is — it covers that item only and continues across relevant follow-ups in this chat until completed, withdrawn, replaced, or limited.
 - Capture every request, correction, and aside as an item, including asides that
   are unrelated to what you are currently doing. Never refuse a reminder for
   being off-topic. If I say "add this to outstanding items" or "remember this",

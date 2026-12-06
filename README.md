@@ -131,7 +131,7 @@ The other thing that makes the ledger worth trusting: the skill may not claim a 
 
 `implemented` never becomes `verified` because something "should" work. Three distinctions do most of the work here:
 
-- **A label is not a licence.** `in-progress` is a description of a turn you authorized. When that turn ends, the permission ends with it — resuming needs you to say so again.
+- **A label is not a licence.** `in-progress` is a description of a turn you authorized. The label grants no permission. An explicit assignment in this chat remains valid for relevant follow-ups until completed, withdrawn, replaced, or limited.
 - **`waiting-on-you` is not `blocked`.** "Blocked" reads as *nothing to be done* and gets ignored for a week. If the only missing thing is your click, your key, or your yes, the ledger says so and tells you exactly what to press.
 - **`reminder` is not a neglected request.** It was parked deliberately, so it stays visible and never retires itself. Ordinary actionable work comes first; if the reminder is the only active unfinished item, it can be the recommendation without changing status or starting anything.
 
@@ -259,8 +259,7 @@ item exists; after every alternative has been considered, return the best
 still-open item with a current first step. Anything needing my click, key, or approval is
 `waiting-on-you`, not `blocked`. Never start, resume, investigate, research,
 prepare, do pre-work for, dispatch, route, hand off, continue, or complete an
-item unless my current message names it and tells you to. That authority ends
-with the response turn. If I ask for the whole list, give it to me in the answer
+item unless my current message names it and tells you to. Explicit permission for the same assigned work continues across relevant follow-up turns in this chat until completed, withdrawn, replaced, or limited. If I ask for the whole list, give it to me in the answer
 and keep the footer to one line. In a Git-project task, create or resolve the
 per-chat ledger under `.outstanding-items/<task-id>/`, add `/.outstanding-items/`
 to the project's `.gitignore`, and keep project storage on unless I explicitly
@@ -284,7 +283,7 @@ footer's last line, never label an item `verified` without evidence you observed
 in this session, and never label something `blocked` when it is really waiting on
 me. Being on the list, being suggested, or being labelled `in-progress` is never
 permission to work on something — only my current message naming the item is, and
-that authority ends with the response turn. For a Git-project session, create or
+that explicit assignment continues across relevant follow-up turns in this chat until completed, withdrawn, replaced, or limited; it grants no authority over other items. For a Git-project session, create or
 resolve the per-chat ledger under `.outstanding-items/<task-id>/`, add
 `/.outstanding-items/` to `.gitignore`, and keep project storage on unless I
 explicitly opt out.

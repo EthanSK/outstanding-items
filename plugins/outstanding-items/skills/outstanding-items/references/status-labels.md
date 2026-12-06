@@ -24,9 +24,9 @@ The requested / planned / implemented / verified split exists to stop optimistic
 
 `in-progress` means: the user named this item, told you to start it, and you are on it in this turn. Write their instruction into the note (`started on your "do the skip link now"`), so a later reader can see where the authority came from.
 
-- It is not a claim on the future. When the turn ends, the authority ends with it.
-- Resuming needs a fresh instruction naming the item. "It was already in progress" is not one.
-- At the end of the authorized turn, reconcile the temporary label to evidence: use `implemented` if material work changed; `planned` if nothing changed but an agreed route exists; otherwise `requested`. Later resumption still needs a fresh named instruction.
+- A status label is not authority. Explicit permission for the same assigned work continues across relevant follow-up turns in this chat until that work is completed, withdrawn, replaced, or explicitly limited. It never authorizes another ledger item, another chat, or a required action-time approval.
+- Resuming requires the actual still-active assignment or a new explicit instruction. "It was already in progress" is not one.
+- At the end of the authorized turn, reconcile the temporary label to evidence: use `implemented` if material work changed; `planned` if nothing changed but an agreed route exists; otherwise `requested`. Later resumption must recover the actual still-active assignment or a new explicit instruction.
 - Never apply it to something you decided to start. If there is no instruction to quote, there is no `in-progress`.
 
 ## `waiting-on-you` versus `blocked`

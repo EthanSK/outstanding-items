@@ -12,7 +12,8 @@ description: Hold the user's ledger of outstanding items so nothing is dropped, 
 The ledger is the user's record, not a queue you work through. Listing, sorting, ranking, syncing, or recommending an item never authorizes you to start, resume, continue, investigate, research, prepare, do pre-work for, dispatch, route for execution, or complete it.
 
 - Only a fresh, explicit instruction from the user naming a specific item authorizes work on that item.
-- A backlog entry, a suggestion, a ranking, a status label, an older instruction, a related-task delta, age, urgency, or a dependency is not authority.
+- A backlog entry, a suggestion, a ranking, a status label, a completed or superseded instruction, a related-task delta, age, urgency, or a dependency is not authority.
+- Explicit permission for the same assigned work continues across relevant follow-up turns in this chat until that work is completed, withdrawn, replaced, or explicitly limited. It never authorizes another ledger item, another chat, or a required action-time approval.
 - Maintaining, summarising, sorting, or curating the ledger is never permission to act on it.
 - When authorization is unclear, stale, or implied rather than stated, maintain the ledger and wait.
 
@@ -102,7 +103,7 @@ Never skip a rung. `implemented` never becomes `verified` because it "should" wo
 
 Three distinctions carry most of the weight:
 
-- **A label is not a licence.** `in-progress`, `planned`, and `implemented` describe what happened, not what you may do next. When an authorized turn ends, reconcile any temporary `in-progress` label to the evidence: `implemented` if material work changed, `planned` if nothing changed but an agreed route exists, otherwise `requested`. Authority ends with the turn, and later work needs a fresh instruction naming the item.
+- **A label is not a licence.** `in-progress`, `planned`, and `implemented` describe what happened, not what you may do next. When an authorized turn ends, reconcile any temporary `in-progress` label to the evidence: `implemented` if material work changed, `planned` if nothing changed but an agreed route exists, otherwise `requested`. The label never grants authority. Explicit permission for the same assigned work continues across relevant follow-up turns in this chat until that work is completed, withdrawn, replaced, or explicitly limited. It never authorizes another ledger item, another chat, or a required action-time approval.
 - **`waiting-on-you` is not `blocked`.** If the only missing thing is the user — a click, a yes, a key, a physical presence — label it `waiting-on-you`, name the exact action, and keep it out of the impasse pile. Reserve `blocked` for a real external wall you have already tried to get around.
 - **`reminder` is not a neglected `requested`.** It is deliberately parked. Keep it in the ledger, never let it drift into Done on its own, and never let it become the footer's suggestion unless the user asks or new urgency arrives.
 

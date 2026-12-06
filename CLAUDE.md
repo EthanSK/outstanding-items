@@ -67,8 +67,7 @@ Use the `outstanding-items` skill in any session where I make more than one requ
 
 - The outstanding items are mine. Being on the list, being suggested, being
   ranked first, or being labelled `in-progress` is never permission to work on
-  something. Only my current message naming the item is, and that authority
-  ends with the response turn.
+  something. Only my current message naming the item is, and that explicit assignment continues across relevant follow-up turns in this chat until completed, withdrawn, replaced, or limited; it grants no authority over other items.
 - Capture every request, correction, and aside as an item, including asides that
   are unrelated to the current work. Never refuse a reminder for being
   off-topic, and never start something because I asked you to remember it.
@@ -156,8 +155,7 @@ section. The list is mine: capture it, keep it out of the chat, suggest at most
 one next move, and wait for my current message to name the item you should
 start. `You` means I explicitly asked for that Outstanding Items entry; a normal
 work request captured automatically is `Agent`. Each known-origin entry records
-the specific discussion point that triggered its capture. Authority ends with that
-response turn. Create or resolve this chat's ledger under
+the specific discussion point that triggered its capture. Explicit permission for the same assigned work continues across relevant follow-up turns in this chat until completed, withdrawn, replaced, or limited. Create or resolve this chat's ledger under
 `.outstanding-items/<task-id>/outstanding-items.json` before the first capture,
 add `/.outstanding-items/` to the repository's `.gitignore`, and keep project
 storage on unless I explicitly opt out. Link a running editor as **Full

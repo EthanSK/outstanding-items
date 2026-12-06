@@ -514,8 +514,10 @@ def check_authority_matrix() -> list[str]:
         if decisions.get(key) != "No":
             problems.append(f"authority decision {key!r} must be No, found {decisions.get(key)!r}")
     if decisions.get("fresh-explicit-instruction") != "Yes":
-        problems.append("fresh-explicit-instruction must be the sole Yes authority case")
-    unexpected_yes = sorted(key for key, answer in decisions.items() if answer == "Yes" and key != "fresh-explicit-instruction")
+        problems.append("fresh-explicit-instruction must authorize the specifically assigned work")
+    if decisions.get("continuing-explicit-assignment") != "Yes":
+        problems.append("continuing-explicit-assignment must preserve scoped permission")
+    unexpected_yes = sorted(key for key, answer in decisions.items() if answer == "Yes" and key not in {"fresh-explicit-instruction", "continuing-explicit-assignment"})
     if unexpected_yes:
         problems.append(f"unexpected Yes authority cases: {', '.join(unexpected_yes)}")
 
@@ -529,8 +531,8 @@ def check_authority_matrix() -> list[str]:
         if dangerous in core:
             problems.append(f"SKILL.md retains execution-shaped wording: {dangerous!r}")
     for required in (
-        "current message",
-        "once that turn ends, the authority ends",
+        "explicit user instruction",
+        "permission for the same assigned work continues",
         "memory propagation never uses a task-triggering send",
     ):
         combined = (read(SKILL_MD) + "\n" + authority).lower()
